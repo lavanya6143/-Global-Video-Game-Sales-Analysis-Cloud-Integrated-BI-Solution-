@@ -43,13 +43,6 @@ This is a **custom-designed, sci-fi-themed Power BI dashboard** I created to exp
 - **Excel** (for external validation and workaround fixes)
 - **Custom Visuals**: Radar Chart (AppSource)
 
----
-
-## 📸 Sample Report Screenshot
-
-![Sales by Region – Radar Chart for North America](Page%201%20report.png)
-
-> A sleek, AI-themed visual layer with interactive bookmarks to toggle regions and genre sales data.
 
 ---
 
